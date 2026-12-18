@@ -1,5 +1,7 @@
 ## 按症状定位问题
 
+Lite 没有独立诊断页面。请先在「模型管理」中检查所选语言对应的模型和许可，再检查音源。快捷键冲突时请退出另一个版本。
+
 | 现象 | 建议按顺序检查 |
 | --- | --- |
 | 找不到目标应用 | 先播放有声内容，再重新选择应用。应用重启后请重新选择进程。 |
@@ -11,7 +13,7 @@
 | 有英文但看不到中文 | 确认翻译开启，显示模式选双语，等待一句话确认。若仍没有译文，检查运行库与模型初始化状态。 |
 | 字幕看不全或停在旧句 | 调整[字幕尺寸和跟随设置](https://github.com/HITgyh/Voxen/wiki/Subtitles)，检查是否暂停跟随。 |
 
-![诊断页面](https://raw.githubusercontent.com/HITgyh/Voxen/v0.3.1/docs/images/diagnostics.png)
+![诊断页面](https://raw.githubusercontent.com/HITgyh/Voxen/v0.4.0/docs/images/diagnostics.png)
 
 ## 仍然无法解决
 

@@ -2,9 +2,18 @@
 
 Voxen 为 Windows 上正在播放声音的应用生成实时字幕。你可以只看原文，也可以让中文译文跟着说话进度更新。语音识别和翻译都在本机完成。
 
-[安装 v0.3.1](https://github.com/HITgyh/Voxen/wiki/Installation) · [第一次使用](https://github.com/HITgyh/Voxen/wiki/Quick-Start) · [常见问题](https://github.com/HITgyh/Voxen/wiki/Troubleshooting) · [English](https://github.com/HITgyh/Voxen/wiki/English)
+[安装 v0.4.0](https://github.com/HITgyh/Voxen/wiki/Installation) · [第一次使用](https://github.com/HITgyh/Voxen/wiki/Quick-Start) · [常见问题](https://github.com/HITgyh/Voxen/wiki/Troubleshooting) · [English](https://github.com/HITgyh/Voxen/wiki/English)
 
-![Voxen 浮动字幕](https://raw.githubusercontent.com/HITgyh/Voxen/v0.3.1/docs/images/floating-subtitles.png)
+## 选择版本
+
+| 版本 | 适合场景 | 下载 |
+| --- | --- | --- |
+| [标准版](https://github.com/HITgyh/Voxen/wiki/Quick-Start) | 实时转录、历史查询、导出字幕 | [标准版安装包](https://github.com/HITgyh/Voxen/releases/download/v0.4.0/Voxen_0.4.0_x64-setup.exe) |
+| [Lite 版](https://github.com/HITgyh/Voxen/wiki/Lite) | 只看浮动字幕，不保存转录历史 | [Lite 安装包](https://github.com/HITgyh/Voxen/releases/download/v0.4.0/Voxen-Lite_0.4.0_x64-setup.exe) |
+
+两个版本共用默认模型目录，设置独立。建议一次运行一个版本，避免全局快捷键冲突。下载后请核对 [SHA256SUMS.txt](https://github.com/HITgyh/Voxen/releases/download/v0.4.0/SHA256SUMS.txt) 中对应的一行。
+
+![Voxen 浮动字幕](https://raw.githubusercontent.com/HITgyh/Voxen/v0.4.0/docs/images/floating-subtitles.png)
 
 ## 按任务查找
 
@@ -17,4 +26,4 @@ Voxen 为 Windows 上正在播放声音的应用生成实时字幕。你可以�
 | 把会议转录导入视频编辑器 | [历史与导出](https://github.com/HITgyh/Voxen/wiki/Export) |
 | 确认捕获范围和本地保存内容 | [隐私与数据](https://github.com/HITgyh/Voxen/wiki/Privacy) |
 
-本指南对应 **v0.3.1**。遇到可重复的问题，请先查看[排查步骤](https://github.com/HITgyh/Voxen/wiki/Troubleshooting)，再到 [GitHub Issues](https://github.com/HITgyh/Voxen/issues) 反馈。
+本指南对应 **v0.4.0**。遇到可重复的问题，请先查看[排查步骤](https://github.com/HITgyh/Voxen/wiki/Troubleshooting)，再到 [GitHub Issues](https://github.com/HITgyh/Voxen/issues) 反馈。
