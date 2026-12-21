@@ -10,3 +10,4 @@
 - [隐私与数据](https://github.com/HITgyh/Voxen/wiki/Privacy)
 - [常见问题](https://github.com/HITgyh/Voxen/wiki/Troubleshooting)
 - [English](https://github.com/HITgyh/Voxen/wiki/English)
+- [版本更新记录](https://github.com/HITgyh/Voxen/wiki/Versions)

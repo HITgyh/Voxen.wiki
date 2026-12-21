@@ -13,8 +13,14 @@ Lite 没有独立诊断页面。请先在「模型管理」中检查所选语言
 | 有英文但看不到中文 | 确认翻译开启，显示模式选双语，等待一句话确认。若仍没有译文，检查运行库与模型初始化状态。 |
 | 字幕看不全或停在旧句 | 调整[字幕尺寸和跟随设置](https://github.com/HITgyh/Voxen/wiki/Subtitles)，检查是否暂停跟随。 |
 
-![诊断页面](https://raw.githubusercontent.com/HITgyh/Voxen/v0.4.0/docs/images/diagnostics.png)
+![诊断页面](https://raw.githubusercontent.com/HITgyh/Voxen/v0.4.1/docs/images/diagnostics.png)
 
 ## 仍然无法解决
 
 [创建问题报告](https://github.com/HITgyh/Voxen/issues/new)时附上 Voxen 版本、Windows 版本、显卡、识别语言、目标应用、复现步骤和错误提示。请先移除私人内容。
+
+## 音源断开、字幕消失或模型被占用
+
+- **播放器重启后没有声音**　先播放有对白的内容，刷新列表，重新选择正在发声的应用。若仍在重连，先停止再开始。
+- **实时转录有文字但浮窗不见了**　检查“无语音时隐藏字幕”，临时设为“永不”。若手动关闭过浮窗，用显示字幕快捷键重新打开。
+- **无法删除或重新下载模型**　检查标准版和 Lite，停止使用该模型的会话，等待其他窗口下载或校验完成。若模型仍在使用，请退出占用它的程序再试。

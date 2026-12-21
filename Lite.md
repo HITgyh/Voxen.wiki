@@ -1,6 +1,6 @@
 # Voxen Lite
 
-[English](#english) · [下载发行版](https://github.com/HITgyh/Voxen/releases) · [标准版说明](https://github.com/HITgyh/Voxen/blob/v0.4.0/README.zh-CN.md)
+[English](#english) · [下载发行版](https://github.com/HITgyh/Voxen/releases) · [标准版说明](https://github.com/HITgyh/Voxen/blob/v0.4.1/README.zh-CN.md)
 
 ## 第一次使用
 
@@ -9,6 +9,10 @@
 3. 播放视频，在 Lite 中选择正在发声的应用和对白语言。只捕获所选应用及其子进程的音频。
 4. 点击 **模型管理**，确认相应模型许可并下载缺少的模型。同一 Windows 用户默认共享两版的识别和翻译模型。Lite 读取标准版已明确确认的模型 ID，界面偏好和音源选择独立保存。
 5. 按需开启中文翻译，选择原文、双语或译文，再开始转录。模型就绪后可离线使用。
+
+## 偏好设置与音源
+
+在 **偏好设置** 中调整主题、界面语言与快捷键。若按键冲突，请换用未被占用的组合。最近使用的应用名称只用于提示，播放器重启后请刷新并确认当前音源。重连期间可以直接停止转录。
 
 ## 如何控制字幕
 
@@ -32,4 +36,4 @@ Starting shows the captions. Stopping hides them when the session ends. Hiding c
 
 ## Local development
 
-With the [build prerequisites](https://github.com/HITgyh/Voxen/blob/v0.4.0/docs/RELEASE_GUIDE.md) installed, use `npm run lite:dev` for development or `npm run lite:build` for a local installer. The default output is `src-tauri/target/lite/release/bundle/nsis/`. The release pipeline replaces the space in the Lite installer name with a hyphen.
+With the [build prerequisites](https://github.com/HITgyh/Voxen/blob/v0.4.1/docs/RELEASE_GUIDE.md) installed, use `npm run lite:dev` for development or `npm run lite:build` for a local installer. The default output is `src-tauri/target/lite/release/bundle/nsis/`. The release pipeline replaces the space in the Lite installer name with a hyphen.

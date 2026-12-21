@@ -4,7 +4,7 @@
 
 实时转录中的临时文本仍可能变化。等最后一句确认后停止转录，在历史记录中打开对应会话，选择导出内容和文件格式。
 
-![实时转录](https://raw.githubusercontent.com/HITgyh/Voxen/v0.4.0/docs/images/live-transcript.png)
+![实时转录](https://raw.githubusercontent.com/HITgyh/Voxen/v0.4.1/docs/images/live-transcript.png)
 
 | 用途 | 格式 |
 | --- | --- |
