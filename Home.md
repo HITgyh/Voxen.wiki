@@ -1,5 +1,7 @@
 # Voxen 使用指南
 
+> [稳定版 v0.4.1](https://github.com/HITgyh/Voxen/releases/tag/v0.4.1) · [测试版 v0.5.0-beta.1](https://github.com/HITgyh/Voxen/releases/tag/v0.5.0-beta.1) · [麦克风使用指南](https://github.com/HITgyh/Voxen/wiki/Microphone-Beta)。麦克风输入仅在 Beta 中开放。
+
 Voxen 为 Windows 上正在播放声音的应用生成实时字幕。你可以只看原文，也可以让中文译文跟着说话进度更新。语音识别和翻译都在本机完成。
 
 [安装 v0.4.1](https://github.com/HITgyh/Voxen/wiki/Installation) · [第一次使用](https://github.com/HITgyh/Voxen/wiki/Quick-Start) · [常见问题](https://github.com/HITgyh/Voxen/wiki/Troubleshooting) · [English](https://github.com/HITgyh/Voxen/wiki/English)

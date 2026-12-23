@@ -1,5 +1,7 @@
 **[Voxen 使用指南](https://github.com/HITgyh/Voxen/wiki/Home)**
 
+- [麦克风测试版](https://github.com/HITgyh/Voxen/wiki/Microphone-Beta)
+
 - [安装与校验](https://github.com/HITgyh/Voxen/wiki/Installation)
 - [Lite 使用指南](https://github.com/HITgyh/Voxen/wiki/Lite)
 - [标准版第一次使用](https://github.com/HITgyh/Voxen/wiki/Quick-Start)

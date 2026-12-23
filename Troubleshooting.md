@@ -1,5 +1,7 @@
 ## 按症状定位问题
 
+> [稳定版 v0.4.1](https://github.com/HITgyh/Voxen/releases/tag/v0.4.1) · [测试版 v0.5.0-beta.1](https://github.com/HITgyh/Voxen/releases/tag/v0.5.0-beta.1) · [麦克风使用指南](https://github.com/HITgyh/Voxen/wiki/Microphone-Beta)。麦克风输入仅在 Beta 中开放。
+
 Lite 没有独立诊断页面。请先在「模型管理」中检查所选语言对应的模型和许可，再检查音源。快捷键冲突时请退出另一个版本。
 
 | 现象 | 建议按顺序检查 |

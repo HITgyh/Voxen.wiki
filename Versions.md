@@ -1,5 +1,7 @@
 ## Voxen 版本更新记录
 
+> [稳定版 v0.4.1](https://github.com/HITgyh/Voxen/releases/tag/v0.4.1) · [测试版 v0.5.0-beta.1](https://github.com/HITgyh/Voxen/releases/tag/v0.5.0-beta.1) · [麦克风使用指南](https://github.com/HITgyh/Voxen/wiki/Microphone-Beta)。麦克风输入仅在 Beta 中开放。
+
 当前稳定版为 [v0.4.1](https://github.com/HITgyh/Voxen/releases/tag/v0.4.1)。首次安装请先看[安装与校验](https://github.com/HITgyh/Voxen/wiki/Installation)。选择标准版可查看历史和导出，选择 Lite 可直接控制实时字幕。
 
 | 版本与下载 | 主要变化 |

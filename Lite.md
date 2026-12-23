@@ -1,5 +1,7 @@
 # Voxen Lite
 
+> [稳定版 v0.4.1](https://github.com/HITgyh/Voxen/releases/tag/v0.4.1) · [测试版 v0.5.0-beta.1](https://github.com/HITgyh/Voxen/releases/tag/v0.5.0-beta.1) · [麦克风使用指南](https://github.com/HITgyh/Voxen/wiki/Microphone-Beta)。麦克风输入仅在 Beta 中开放。
+
 [English](#english) · [下载发行版](https://github.com/HITgyh/Voxen/releases) · [标准版说明](https://github.com/HITgyh/Voxen/blob/v0.4.1/README.zh-CN.md)
 
 ## 第一次使用

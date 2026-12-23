@@ -1,5 +1,9 @@
 ## Voxen for Windows · v0.4.1
 
+[Stable v0.4.1](https://github.com/HITgyh/Voxen/releases/tag/v0.4.1) · [v0.5.0-beta.1 for Windows x64](https://github.com/HITgyh/Voxen/releases/tag/v0.5.0-beta.1) · [Microphone guide](https://github.com/HITgyh/Voxen/wiki/Microphone-Beta)
+
+Standard and Lite offer optional microphone input in Beta. Use separate installation folders for each edition and channel. Both start with application audio.
+
 Voxen captions audio from a selected Windows application and its child processes. Speech recognition and optional Chinese translation run locally.
 
 Choose **Standard** for saved transcripts and export or [**Lite**](https://github.com/HITgyh/Voxen/wiki/Lite#english) for floating captions without saved history. The steps below describe Standard.

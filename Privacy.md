@@ -1,5 +1,7 @@
 ## 音频和文字分别如何处理
 
+> [稳定版 v0.4.1](https://github.com/HITgyh/Voxen/releases/tag/v0.4.1) · [测试版 v0.5.0-beta.1](https://github.com/HITgyh/Voxen/releases/tag/v0.5.0-beta.1) · [麦克风使用指南](https://github.com/HITgyh/Voxen/wiki/Microphone-Beta)。麦克风输入仅在 Beta 中开放。
+
 **音频范围**　Voxen 通过 Windows WASAPI 捕获所选应用及其子进程的声音。它不会自动改用麦克风或全系统音频。选中浏览器时，同一进程树中的其他页面也可能被识别。
 
 **本地处理**　音频使用有容量上限的内存缓冲区，不写入录音文件。语音活动检测、语音识别和翻译都在本机运行。安装运行库和首次获取模型需要网络，模型就绪后转录和翻译可以离线运行。

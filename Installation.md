@@ -1,5 +1,7 @@
 ## 安装 Windows 版
 
+> [稳定版 v0.4.1](https://github.com/HITgyh/Voxen/releases/tag/v0.4.1) · [测试版 v0.5.0-beta.1](https://github.com/HITgyh/Voxen/releases/tag/v0.5.0-beta.1) · [麦克风使用指南](https://github.com/HITgyh/Voxen/wiki/Microphone-Beta)。麦克风输入仅在 Beta 中开放。
+
 建议使用已验证的 Windows 11 x64 环境。语音识别支持 NVIDIA CUDA 加速，也可使用 CPU。翻译使用 CPU。安装和首次下载模型时请保持联网。
 
 1. 打开 [v0.4.1 下载页](https://github.com/HITgyh/Voxen/releases/tag/v0.4.1)，选择标准版 **Voxen_0.4.1_x64-setup.exe** 或 Lite 版 **Voxen-Lite_0.4.1_x64-setup.exe**，并下载 **SHA256SUMS.txt**。Source code 是源码压缩包。

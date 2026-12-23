@@ -1,5 +1,7 @@
 > 本页适用于标准版。[Lite 使用指南](https://github.com/HITgyh/Voxen/wiki/Lite)
 
+> [稳定版 v0.4.1](https://github.com/HITgyh/Voxen/releases/tag/v0.4.1) · [测试版 v0.5.0-beta.1](https://github.com/HITgyh/Voxen/releases/tag/v0.5.0-beta.1) · [麦克风使用指南](https://github.com/HITgyh/Voxen/wiki/Microphone-Beta)。麦克风输入仅在 Beta 中开放。
+
 ## 用英文视频试一次中英字幕
 
 1. 在浏览器或播放器中播放一段有清晰英语对白的视频，保持声音开启。
